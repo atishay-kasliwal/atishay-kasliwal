@@ -26,10 +26,16 @@ Right now I am building **[Atriveo](https://www.atriveo.com)**, a set of focused
 
 ## Open source
 
-I contribute to open-source infrastructure at NVIDIA, Red Hat, Intuit and Mezmo, and to the scientific Python stack: SciPy, statsmodels, UMAP and Nixtla.
+I contribute to llama.cpp, Apache Airflow and Kubernetes tooling, to open-source infrastructure at NVIDIA, Red Hat, Intuit and Mezmo, and to the scientific Python stack: SciPy, statsmodels, UMAP and Nixtla.
 
 | | Project | What I did |
 |:-:|---|---|
+| <img src="https://github.com/ggml-org.png?size=128" width="44" alt="llama.cpp" /> | **[llama.cpp](https://github.com/ggml-org/llama.cpp)**<br /><sub>LLM inference in C/C++ · ★ 138.6k</sub> | Qwen2-VL and Qwen2.5-VL read their RMS norm epsilon again, which had been left at 0 and could turn an all-zero embedding into NaN |
+| <img src="https://github.com/apache.png?size=128" width="44" alt="Apache" /> | **[Apache Airflow](https://github.com/apache/airflow)**<br /><sub>★ 47.9k</sub> | Every `airflow` command stopped printing two `argparse.FileType` deprecation warnings on Python 3.14, with export behavior unchanged |
+| <img src="https://github.com/rustfs.png?size=128" width="44" alt="RustFS" /> | **[RustFS](https://github.com/rustfs/rustfs)**<br /><sub>S3-compatible object storage · ★ 37.1k</sub> | A blocked scanner checkpoint rotation now reports the reclaim error that caused it instead of a bare message |
+| <img src="https://github.com/we-promise.png?size=128" width="44" alt="Sure" /> | **[Sure](https://github.com/we-promise/sure)**<br /><sub>Personal finance app · ★ 19.4k</sub> | A signup that included `user[name]` no longer returns a 500 |
+| <img src="https://github.com/tinygo-org.png?size=128" width="44" alt="TinyGo" /> | **[TinyGo](https://github.com/tinygo-org/tinygo)**<br /><sub>Go compiler for small places · ★ 18.2k</sub> | `-size` reports work for 32-bit Windows builds instead of panicking before the binary is written |
+| <img src="https://github.com/kubescape.png?size=128" width="44" alt="Kubescape" /> | **[Kubescape](https://github.com/kubescape/kubescape)**<br /><sub>Kubernetes security platform · ★ 12.0k</sub> | One shared rule for `NO_COLOR`, `FORCE_COLOR` and `TERM`, replacing eight copies that disagreed |
 | <img src="https://github.com/NVIDIA.png?size=128" width="44" alt="NVIDIA" /> | **[NVKR](https://github.com/dsx-ai-factory/nvkr)**<br /><sub>NVIDIA · build and release for the NVIDIA Kubernetes Engine</sub> | CLI features for exploring and releasing builds: `catalog show`, `run list`, `release diff`, `definition init` and filters for `release browse` |
 | <img src="https://github.com/NVIDIA.png?size=128" width="44" alt="NVIDIA" /> | **[workload-map](https://github.com/dsx-ai-factory/workload-map)**<br /><sub>NVIDIA · maps Kubernetes workload types to one generic model</sub> | `kli` CLI features: `--sort-by` for `kli get`, the full set of `kli definitions` filters, and overridden definitions with a STATUS column |
 | <img src="https://github.com/NVIDIA.png?size=128" width="44" alt="NVIDIA" /> | **[nodewright](https://github.com/NVIDIA/nodewright)**<br /><sub>NVIDIA · Kubernetes operator for node OS customizations</sub> | Replaces stale or unreadable drain blockers, and keeps the webhook Secret name in the kustomize Role in sync |
