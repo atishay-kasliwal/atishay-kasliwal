@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://atishaykasliwal.com">Portfolio</a> ·
-  <a href="https://www.atriveo.com">Atriveo</a> ·
   <a href="https://www.linkedin.com/in/atishay-kasliwal">LinkedIn</a> ·
   <a href="mailto:katishay@gmail.com">Email</a> ·
   <a href="https://atishaykasliwal.com/Atishay-Kasliwal-Resume.pdf">Résumé</a>
